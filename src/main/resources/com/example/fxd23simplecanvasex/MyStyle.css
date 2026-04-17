@@ -1,0 +1,6 @@
+
+#btnHello
+{
+    -fx-shape: "M250 100 L650 100 L450 500 Z";
+    -fx-background-color: pink;
+}
